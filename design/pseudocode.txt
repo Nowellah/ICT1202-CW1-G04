@@ -1,0 +1,66 @@
+
+ Project:  ICT1202 Coursework 1 - Group 04
+ Case:     Case 19 Version A (SACCO Loans)
+ File:     design/pseudocode.txt
+ Purpose:  Determine SACCO loan eligibility and calculate the
+           maximum loan amount based on member savings and
+         months of membership.
+
+START
+
+       Constants (Business Rules and Input Limits)
+    CONSTANT MIN_SAVINGS     = 500,000
+    CONSTANT MAX_SAVINGS     = 50000,,000
+    CONSTANT MIN_MONTHS      = 6
+    CONSTANT MAX_MONTHS      = 600
+    CONSTANT LOAN_MULTIPLIER = 3
+
+         Variable Declarations
+    DECLARE savings AS INTEGER
+    DECLARE months  AS INTEGER
+    DECLARE maxLoan AS INTEGER
+
+        Step 1: Collect Inputs
+    DISPLAY "Enter savings balance (UGX, 0 to 50,000,000): "
+    INPUT savings
+
+    DISPLAY "Enter months of membership (0 to 600): "
+    INPUT months
+
+       Step 2: Validate Inputs
+    IF savings < 0 OR savings > MAX_SAVINGS THEN
+        DISPLAY "Input Error: Savings balance must be a whole number between 0 and 50,000,000."
+        STOP
+    END IF
+
+    IF months < 0 OR months > MAX_MONTHS THEN
+        DISPLAY "Input Error: Months of membership must be a whole number between 0 and 600."
+        STOP
+    END IF
+
+       Step 3: Evaluate Eligibility and Output Loan Slip
+    DISPLAY "------------------------------------------"
+    DISPLAY "           SACCO LOAN SLIP         "
+    DISPLAY "------------------------------------------"
+
+    IF savings >= MIN_SAVINGS AND months >= MIN_MONTHS THEN
+        maxLoan = savings * LOAN_MULTIPLIER
+        DISPLAY "Decision: ELIGIBLE"
+        DISPLAY "Maximum Loan Amount: UGX ", maxLoan
+    ELSE
+        maxLoan = 0
+
+        IF savings < MIN_SAVINGS AND months < MIN_MONTHS THEN
+            DISPLAY "Decision: NOT ELIGIBLE (savings below UGX 500,000 and membership under 6 months)"
+        ELSE IF savings < MIN_SAVINGS THEN
+            DISPLAY "Decision: NOT ELIGIBLE (savings below UGX 500,000)"
+        ELSE
+            DISPLAY "Decision: NOT ELIGIBLE (membership under 6 months)"
+        END IF
+
+        DISPLAY "Maximum Loan Amount: UGX ", maxLoan
+    END IF
+
+    DISPLAY "-------------------------------------------"
+
+END
