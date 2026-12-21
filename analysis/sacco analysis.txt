@@ -1,0 +1,37 @@
+IPO TABLE AND RULES – Case 19 Version A (SACCO Loans)
+
+1. WHAT THE CLIENT WANTS ( Understanding the problem)
+
+    The client wants an automated program that determines whether a member qualifies for a loan and,
+    where the member qualifies,calculate the maximum loan that may be offered based on the member’s savings
+    A SACCO receives loan requests from its members. Before a loan is considered, the loans officer must 
+    check the member’s savings balance and how long the member has belonged to the SACCO
+    Under this version of the rules, a member qualifies only when their savings are at least UGX 500,000 and their membership period is at least six months
+    Both requirements must be met
+    If the member meets both requirements, the maximum loan is calculated as three times the savings balance
+    If either requirement is not met, the member is not eligible and the maximum loan is UGX 0
+    The program should explain the reason for ineligibility instead of treating a valid but unsuccessful application as an input error
+
+2. INPUT – PROCESS – OUTPUT TABLE
+
+INPUTS (what the program asks for)
+
+1. Savings balance (UGX) – whole number from 0 to 50,000,000
+2. Months of membership – whole number from 0 to 600
+
+PROCESS (what the program decides)
+
+- First check if the numbers are valid (not negative, not bigger than the limits)
+- If invalid → stop and say which input is wrong
+- If valid:
+  - Check savings >= 500000 AND months >= 6
+  - If yes → calculate max loan = savings * 3
+  - If no → max loan = 0 and explain why
+
+OUTPUT (what the program shows)
+
+- A clear slip that says:
+  - Decision: ELIGIBLE or NOT ELIGIBLE (with reason in brackets if not eligible)
+  - Maximum loan amount in UGX
+- Or a rejection message that names the wrong input (no slip)
+
