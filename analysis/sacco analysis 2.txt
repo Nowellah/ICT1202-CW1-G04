@@ -1,0 +1,34 @@
+LIST OF RULES FOR OUR VERSION (case 19A)
+
+Rates and limits (these go in the codeand named constants later)
+>MIN SAVINGS = 500000
+>MIN MONTHS = 6
+>LOAN MULTIPLIER = 3
+>MAX SAVINGS ALLOWED = 50000000
+>MAX MONTHS ALLLOWED = 600
+
+Eligibility rules:
+1. Savings must be 500000 UGX or more
+2. Membership must be 6months or more
+3. Both conditions must be true at the same time
+4. If eligible , maximum loan = savings*3
+5. If not eligible, Maximum loan = 0 and the program must say the reason 
+
+Impossible input (program must reject and stop):
+- Savings less than 0 or more than 50,000,000
+- Months less than 0 or more than 600
+- Any non whole number (but we will only ask for whole numbers)
+
+PROCESSING LOGIC AND DECISION ANALYSIS
+  The solution has two main stages: input validation and loan eligibility checking.
+
+1. Input validation
+     The savings balance must be a whole numbe from UGX 0 to UGX 50,000,000. The membership period must be a whole number frm 0 to 600 months. A negative savings balance,
+ a savings balance above the maximum, a negative membership period  or a membership period above 600 months is invalid input.
+     Theprogram must identify the incorrect input and end without printing a loan result.
+
+2. Eligibility decision
+       After the validation, the program checks the two conditions together, the logical AND operator(&&)is suitable because both conditions must be true. The decision can be expressed as;
+			eligible = (savings >= 500,000) &&(months >=6)
+      If the expression is true, the member is eligible and the maximum loan is savings multiplied by 3. If it is false, the program must display not eligible and state the reason.
+
