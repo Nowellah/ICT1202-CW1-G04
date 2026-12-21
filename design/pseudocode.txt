@@ -10,7 +10,7 @@ START
 
        Constants (Business Rules and Input Limits)
     CONSTANT MIN_SAVINGS     = 500,000
-    CONSTANT MAX_SAVINGS     = 50000,,000
+    CONSTANT MAX_SAVINGS     = 50,000,000
     CONSTANT MIN_MONTHS      = 6
     CONSTANT MAX_MONTHS      = 600
     CONSTANT LOAN_MULTIPLIER = 3
