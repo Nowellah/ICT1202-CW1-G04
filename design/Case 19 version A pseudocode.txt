@@ -1,0 +1,51 @@
+START
+
+    CONSTANT MIN_SAVINGS = 500000
+    CONSTANT MIN_MONTHS = 6
+    CONSTANT LOAN_MULTIPLIER = 3
+    CONSTANT MAX_SAVINGS = 50000000
+    CONSTANT MAX_MONTHS = 600
+
+    DECLARE savings, months, maximumLoan AS INTEGER
+    DECLARE eligible AS BOOLEAN
+
+    DISPLAY "Enter savings balance in UGX:"
+    INPUT savings
+
+    IF savings is not a whole number OR
+       savings < 0 OR savings > MAX_SAVINGS THEN
+        DISPLAY "Invalid savings balance"
+        STOP
+    ENDIF
+
+    DISPLAY "Enter membership period in months:"
+    INPUT months
+
+    IF months is not a whole number OR
+       months < 0 OR months > MAX_MONTHS THEN
+        DISPLAY "Invalid membership period"
+        STOP
+    ENDIF
+
+    eligible = (savings >= MIN_SAVINGS) AND
+               (months >= MIN_MONTHS)
+
+    IF eligible = TRUE THEN
+        maximumLoan = savings * LOAN_MULTIPLIER
+        DISPLAY "Decision: ELIGIBLE"
+    ELSE
+        maximumLoan = 0
+        DISPLAY "Decision: NOT ELIGIBLE"
+
+        IF savings < MIN_SAVINGS THEN
+            DISPLAY "(Insufficient savings)"
+        ENDIF
+
+        IF months < MIN_MONTHS THEN
+            DISPLAY "(Insufficient membership period)"
+        ENDIF
+    ENDIF
+
+    DISPLAY "Maximum loan: UGX ", maximumLoan
+
+STOP
