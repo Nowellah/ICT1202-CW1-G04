@@ -46,7 +46,7 @@ int main(void)
         else
             result = 4;     /* fails both           */
     }
-<<<<<<< HEAD
+
     /*4. Print the slip(switch)*/printf("\n==========LOAN SLIP==========\n");
     switch(result)
     {
@@ -64,14 +64,12 @@ int main(void)
     printf("Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
     break;
     }
-    printf("Maximum loan:UGX%ld\n",max_loan);
+    printf("Maximum loan:UGX%lld\n",max_loan);
     printf("===============================\n");
     return 0;
   }
 
 
-=======
 
-    return 0;
-    }
->>>>>>> f51fbae9eaf090f8ed654a8322114fc737fcc3c3
+
+
