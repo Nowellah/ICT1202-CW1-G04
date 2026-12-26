@@ -20,7 +20,7 @@ int main(void)
     {
         printf("Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX\n");
         return 0;
-
+    }
 
     /* 2. Input and check the months of membership */
     printf("Enter months of membership: ");
@@ -45,4 +45,7 @@ int main(void)
             result = 3;     /* savings too low      */
         else
             result = 4;     /* fails both           */
+    }
+
+    return 0;
     }
