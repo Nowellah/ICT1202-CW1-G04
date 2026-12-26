@@ -20,7 +20,7 @@ int main(void)
     {
         printf("Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX\n");
         return 0;
-
+    }
 
     /* 2. Input and check the months of membership */
     printf("Enter months of membership: ");
@@ -46,3 +46,26 @@ int main(void)
         else
             result = 4;     /* fails both           */
     }
+    /*4. Print the slip(switch)*/printf("\n==========LOAN SLIP==========\n");
+    switch(result)
+    {
+ case 1:
+    max_loan=LOAN_MULTIPLIER
+*savings;
+    printf("Decision:ELIGIBLE\n");
+    break;
+ case 2:
+    printf("Decision:NOT ELIGIBLE(membership below 6 months)\n");
+    break;
+ case 3:
+    printf("Decision:NOT ELIGIBLE(saving below 500,000)\n");
+ case 4:
+    printf("Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
+    break;
+    }
+    printf("Maximum loan:UGX%ld\n",max_loan);
+    printf("===============================\n");
+    return 0;
+  }
+
+
