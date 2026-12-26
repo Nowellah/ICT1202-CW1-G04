@@ -46,6 +46,7 @@ int main(void)
         else
             result = 4;     /* fails both           */
     }
+<<<<<<< HEAD
     /*4. Print the slip(switch)*/printf("\n==========LOAN SLIP==========\n");
     switch(result)
     {
@@ -69,3 +70,8 @@ int main(void)
   }
 
 
+=======
+
+    return 0;
+    }
+>>>>>>> f51fbae9eaf090f8ed654a8322114fc737fcc3c3
