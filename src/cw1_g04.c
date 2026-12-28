@@ -64,7 +64,7 @@ int main(void)
     printf("Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
     break;
     }
-    printf("Maximum loan:UGX%lld\n",max_loan);
+    printf("Maximum loan:UGX%ld\n",max_loan);
     printf("===============================\n");
     return 0;
   }
