@@ -7,12 +7,4 @@
 |4 | saving: 50000000 Months:600|Ambiguous format specifier %lld to represent a long data type variable (line 67)|ELIGIBLE max_loan:UGX150000000.|ELIGIBLE max_loan:UGX150000000.|use %ld instead of %lld|
 |5 |savings: 600000.00 Months: 7 and savings:600000 Months: 6.7|Float values|"Rejcted;saving balance must be a whole number between 0 and 50,000,000.|As expected "Rejcted;saving balance must be a whole number between 0 and 50,000,000"|No changes needed|
 |5 |Savings:Hello! |Testing strings|"Rejcted;saving balance must be a whole number between 0 and 50,000,000"|"Rejcted;saving balance must be a whole number between 0 and 50,000,000"|As expected|
-|6 |Savings: 500000 Months: 6|Both conditions exactly at the limit|
-==========LOAN SLIP==========
-Decision:ELIGIBLE
-Maximum loan:UGX1500000
-===============================|
-==========LOAN SLIP==========
-Decision:ELIGIBLE
-Maximum loan:UGX1500000
-===============================|No changes expected|
+|6 |Savings: 500000 Months: 6|Both conditions exactly at the limit|ELIGIBLE and prints the Receipt|Prints ELIGIBILITY message and shows Maximum loan amount|No changes expected|
