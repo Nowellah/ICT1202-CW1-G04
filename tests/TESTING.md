@@ -9,7 +9,7 @@
 |5|Savings:Hello! |Testing strings|"Rejcted;saving balance must be a whole number between 0 and 50,000,000"|"Rejcted;saving balance must be a whole number between 0 and 50,000,000"|As expected|
 |6|Savings: 500000 Months: 6|Both conditions exactly at the limit|ELIGIBLE and prints the Receipt|Prints ELIGIBILITY message and shows Maximum loan amount|No changes expected|
 |7|Savings: 0 Months: 0|Both conditions fail|Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)|Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)|No changes expected|
-|8|Savings:-1 Months: 12|invalid:negative interers|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX and no receipt|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|Worked as expected|
+|8|Savings:-1|invalid:negative interers|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX and no receipt|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|Worked as expected|
 |9|Savings:800000 Months: 601|invalid:Months above limit|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|worked as expected|
 
 ##Evidence
