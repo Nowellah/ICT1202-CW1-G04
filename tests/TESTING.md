@@ -11,6 +11,11 @@
 |7|Savings: 0 Months: 0|Both conditions fail|Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)|Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)|No changes expected|
 |8|Savings:-1|invalid:negative interers|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX and no receipt|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|Worked as expected|
 |9|Savings:800000 Months: 601|invalid:Months above limit|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|"Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX"|worked as expected|
+|10|savings: 499999 Months: 6|savings just below the limit|Decision:NOT ELIGIBLE(saving below 500,000)|Decision:NOT ELIGIBLE(saving below 500,000)
+Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)|Add a "break" after case 3 (line 62)|
+
+
+
 
 ##Evidence
 
@@ -39,3 +44,22 @@
 ##test8
 
 ![Test case 7](Screenshots/test8.png)
+
+##test9
+
+![Test case 8](Screenshots/test9.png)
+
+##test10
+
+![Test case 9](Screenshots/test10.png)
+
+##test11
+
+![Test case 10](Screenshots/test11.png)
+
+##test12
+
+![Test case 10](Screenshots/test12.png)
+
+
+
