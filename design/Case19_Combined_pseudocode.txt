@@ -1,0 +1,68 @@
+PROJECT: ICT1202 COURSEWORK 1 – GROUP 04
+CASE: CASE 19 VERSION A (SACCO LOANS)
+
+START
+
+1. DECLARE CONSTANTS
+
+CONSTANT MIN_SAVINGS = 500000
+CONSTANT MAX_SAVINGS = 50000000
+CONSTANT MIN_MONTHS = 6
+CONSTANT MAX_MONTHS = 600
+CONSTANT LOAN_MULTIPLIER = 3
+
+2. DECLARE VARIABLES
+
+DECLARE savings AS INTEGER
+DECLARE months AS INTEGER
+DECLARE maximumLoan AS INTEGER
+DECLARE eligible AS BOOLEAN
+
+3. COLLECT MEMBER INFORMATION
+
+DISPLAY "Enter savings balance in UGX:"
+INPUT savings
+
+4. VALIDATE SAVINGS
+
+IF savings is not a whole number OR
+   savings < 0 OR savings > MAX_SAVINGS THEN
+
+    DISPLAY "Invalid savings balance"
+    STOP
+
+ENDIF
+
+5. COLLECT MEMBERSHIP PERIOD
+
+DISPLAY "Enter membership period in months:"
+INPUT months
+
+6. VALIDATE MEMBERSHIP PERIOD
+
+IF months is not a whole number OR
+   months < 0 OR months > MAX_MONTHS THEN
+
+    DISPLAY "Invalid membership period"
+    STOP
+
+ENDIF
+
+7. DETERMINE ELIGIBILITY
+
+eligible = (savings >= MIN_SAVINGS) AND
+           (months >= MIN_MONTHS)
+
+8. CALCULATE MAXIMUM LOAN
+
+IF eligible = TRUE THEN
+
+    maximumLoan = savings * LOAN_MULTIPLIER
+
+ELSE
+
+    maximumLoan = 0
+
+ENDIF
+
+----- COSMAS STARTS FROM HERE -----
