@@ -1,0 +1,10 @@
+Name: Luyima Jeremiah
+Reg. number: VU-BCS-2607-3251-DAY
+Role: coder
+What I produced:
+ - I wrote the input, validation and decision-making part
+ - I defined the fixed values
+ - Also fixed some variable bugs and an bug in the switch block
+My main commits (short commit IDs):
+ fd467dd fixed the minor bugs and errors in the code
+ 4bcb56d added input validation,eligibility checks and added the fixed values
