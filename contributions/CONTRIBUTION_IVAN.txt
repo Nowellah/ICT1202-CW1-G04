@@ -1,0 +1,4 @@
+I wrote the first part of the analysis which included the introduction,
+understanding what the loans officer wanted the program to do and 
+the IPO TABLE,after my colleague wrot the second part and pushed, 
+i pulled again and merged the file into one .txt file.
