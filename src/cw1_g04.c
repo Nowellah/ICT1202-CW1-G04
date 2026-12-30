@@ -1,22 +1,22 @@
 #include <stdio.h>
 
 /* Fixed values */
-#define MIN_SAVING      500000
+#define MIN_SAVINGS      500000
 #define MIN_MONTHS      6
 #define LOAN_MULTIPLIER 3
-#define MAX_SAVING      50000000
+#define MAX_SAVINGS      50000000
 #define MAX_MONTHS      600
 
 int main(void)
 {
     char extra;         /* catches anything after a number  */
-    long savings, months, max_loan = 0;
-    int result;         /* which of the 4 outcomes applies  */
+    long savings, months, maximumloan = 0;
+    int eligible;         /* which of the 4 outcomes applies  */
 
     /* 1. Input and check the savings balance */
     printf("Enter savings balance (UGX): ");
     if (scanf("%ld%c", &savings, &extra) != 2 || extra != '\n' ||
-        savings < 0 || savings > MAX_SAVING)
+        savings < 0 || savings > MAX_SAVINGS)
     {
         printf("Rejected: Savings balance must be a whole number from 0 to 50,000,000 UGX\n");
         return 0;
@@ -32,27 +32,27 @@ int main(void)
     }
 
     /* 3. Make the decision */
-    if (savings >= MIN_SAVING)
+    if (savings >= MIN_SAVINGS)
     {
         if (months >= MIN_MONTHS)
-            result = 1;     /* passes both          */
+            eligible = 1;     /* passes both          */
         else
-            result = 2;     /* membership too short */
+            eligible = 2;     /* membership too short */
     }
     else
     {
         if (months >= MIN_MONTHS)
-            result = 3;     /* savings too low      */
+            eligible = 3;     /* savings too low      */
         else
-            result = 4;     /* fails both           */
+            eligible = 4;     /* fails both           */
     }
 
     /*4. Print the slip(switch)*/printf("\n==========LOAN SLIP==========\n");
-    switch(result)
+    switch(eligible)
     {
  case 1:
-    max_loan=LOAN_MULTIPLIER
-*savings;
+    maximumloan=LOAN_MULTIPLIER
+    *savings;
     printf("Decision:ELIGIBLE\n");
     break;
  case 2:
@@ -60,11 +60,12 @@ int main(void)
     break;
  case 3:
     printf("Decision:NOT ELIGIBLE(saving below 500,000)\n");
+    break;
  case 4:
     printf("Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
     break;
     }
-    printf("Maximum loan:UGX%ld\n",max_loan);
+    printf("Maximum loan:UGX%ld\n",maximumloan);
     printf("===============================\n");
     return 0;
   }
