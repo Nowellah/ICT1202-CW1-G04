@@ -1,0 +1,8 @@
+NAme: MUZON AWAD MUSA SULIMAN
+Reg no: VU-BCS-2607-4460-DAY
+Role: Tester and Documenter
+What I contributed:
+. Tested the C program using the test cases provided in the coursework test-data sheet.
+. Compared the actual program outputs with the expected results to check the accuracy of the calculations.
+. Captured and saved screenshots of the program execution as evidence of the testing process.
+. Identified and reported any errors or differences between the expected and actual outputs to the programmers for correction.
