@@ -1,0 +1,10 @@
+Name:        JORDAN COSMAS AYIKO
+Reg. number: VU-BCD-2607-5264-DAY
+Role:        Pseudocode & Output Design (Part 2)
+What I produced:
+  - Part 2 of the pseudocode in design/pseudocode.txt (Step 9: Generate SACCO Receipt Slip)
+  - Receipt slip display formatting for the member's savings balance and membership period
+  - Conditional output logic for ELIGIBLE and NOT ELIGIBLE loan decisions, including separate reason messages when savings are below UGX 500,000 or membership is under 6 months, and displaying the maximum loan amount
+My main commits (short commit IDs):
+  de725e5  Pseudocode for SACCO LOANS
+  3caaab6  Add Pseudocode for case 19 version A (SACCO LOANS)
