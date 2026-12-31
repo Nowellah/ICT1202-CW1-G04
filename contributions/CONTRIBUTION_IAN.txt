@@ -1,0 +1,13 @@
+Name:         MUGUME IAN
+Reg. number:  VU-BSF-2607-2962-DAY
+Role:         coder
+What I produced:
+  - Contributed to and updated the C border fare calculation source code (src/cw1_g04.c)
+  - Debugged and fixed format specifier and syntax errors (including 64-bit integer formatting)
+  - Resolved Git merge conflicts and compiled the updated project executable
+My main commits (short commit IDs):
+  2591e4f  update file
+  3a32e1e  fix format and syntax errors
+  7e3242f  resolve comflicts
+  5a00162  updated project files
+  
