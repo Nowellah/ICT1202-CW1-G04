@@ -6,3 +6,5 @@ What I contributed:
 . Compared the actual program outputs with the expected results to check the accuracy of the calculations.
 . Captured and saved screenshots of the program execution as evidence of the testing process.
 . Identified and reported any errors or differences between the expected and actual outputs to the programmers for correction.
+My main commits (short commit IDs):
+11a037e  add teasting screenshots and contribution documentation
