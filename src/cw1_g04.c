@@ -47,27 +47,26 @@ int main(void)
             eligible = 4;     /* fails both           */
     }
 
-    /*4. Print the slip(switch)*/printf("\n==========LOAN SLIP==========\n");
+    /*4. Print the slip(switch)*/
+    printf("\n==========LOAN SLIP==========\n");
     switch(eligible)
     {
  case 1:
-    maximumloan=LOAN_MULTIPLIER
-    *savings;
-    printf("Decision:ELIGIBLE\n");
+    maximumloan=LOAN_MULTIPLIER*savings;
+    printf("\nDecision:ELIGIBLE\n");
     break;
  case 2:
-    printf("Decision:NOT ELIGIBLE(membership below 6 months)\n");
+    printf("\nDecision:NOT ELIGIBLE(membership below 6 months)\n");
     break;
  case 3:
-    printf("Decision:NOT ELIGIBLE(saving below 500,000)\n");
+    printf("\nDecision:NOT ELIGIBLE(saving below 500,000)\n");
     break;
  case 4:
-    printf("Decision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
+    printf("\nDecision:NOT ELIGIBLE(saving below 500,000 and membership below 6 months)\n");
     break;
     }
     printf("Maximum loan:UGX%ld\n",maximumloan);
     printf("===============================\n");
-    return 0;
   }
 
 
