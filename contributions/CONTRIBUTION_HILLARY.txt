@@ -1,0 +1,11 @@
+NAME:AHIMBISIBWE HILLARY
+Reg:VU-BCS-2607-3420-DAY
+Role:Pseudocode writer
+What i produced:
+1.Wrote the part1 of the combined SACCO loan application psuedocode
+2.Declared the required constants and variables.
+3.Developed membership period validation.
+4.Developed the savings balance validation.
+5.Designed the loan eligibility calculation.
+6.Developed the maximum loan amount calculation.
+7.Contributed my pseudocode to the combined group design.
