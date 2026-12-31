@@ -17,57 +17,61 @@
 
 
 ##Evidence
+## test1
 
-![Test case 1](Screenshots/test1.png)
+![Test case 1](NuwaherezaDavis_test/test1.png)
 
-##test4
+## test4
 
-![Test case 2](Screenshots/test4.png)
+![Test case 4](NuwaherezaDavis_test/test15.png)
 
-##test5a
+## test5a
 
-![Test case 3](Screenshots/test5a.png)
+![Test case 5a](NuwaherezaDavis_test/test5a.png)
 
-##test5b
+## test5b
 
-![Test case 4](Screenshots/test5b.png)
+![Test case 5b](NuwaherezaDavis_test/test5b.png)
 
-##test6
+## test6
 
-![Test case 5](Screenshots/test6.png)
+![Test case 6](NuwaherezaDavis_test/test6.png)
 
-##test7
+## test7
 
-![Test case 6](Screenshots/test7.png)
+![Test case 7](NuwaherezaDavis_test/test7.png)
 
-##test8
+## test8
 
-![Test case 7](Screenshots/test8.png)
+![Test case 8](NuwaherezaDavis_test/test8.png)
 
-##test9
+## test9
 
-![Test case 8](Screenshots/test9.png)
+![Test case 9](NuwaherezaDavis_test/test9.png)
 
-##test10
+## test10
 
-![Test case 9](Screenshots/test10.png)
+![Test case 10](NuwaherezaDavis_test/test10.png)
 
-##test11
+## test11
 
-![Test case 10](Screenshots/test11.png)
+![Test case 11](NuwaherezaDavis_test/test11.png)
 
-##test12
+## test12
 
-![Test case 10](Screenshots/test12.png)
+![Test case 12](NuwaherezaDavis_test/test12.png)
 
-##test13
+## test13
 
-![Test case 11](Screenshots/test15.png)
+!![Test case 13](NuwaherezaDavis_test/test13.png)
 
-##tets14
+## tets14
 
-![Test case 12](Screenshots/test16.png)
+![Test case 14](NuwaherezaDavis_test/test14.png)
 
+## test15
+
+![Test case 15](NuwaherezaDavis_test/test16.png)
 
 
 
