@@ -1,0 +1,79 @@
+SACCO LOAN APPLICATION
+
+Case 19 Version A – ICT1202 Coursework 1
+
+PART 1 – HILLARY
+
+START
+
+1. Declare Constants
+
+CONSTANT MIN_SAVINGS = 500000
+
+CONSTANT MAX_SAVINGS = 50000000
+
+CONSTANT MIN_MONTHS = 6
+
+CONSTANT MAX_MONTHS = 600
+
+CONSTANT LOAN_MULTIPLIER = 3
+
+2. Declare Variables
+
+DECLARE savings AS INTEGER
+
+DECLARE months AS INTEGER
+
+DECLARE maximumLoan AS INTEGER
+
+DECLARE eligible AS BOOLEAN
+
+3. Collect Member Information
+
+DISPLAY "Enter savings balance in UGX:"
+
+INPUT savings
+
+4. Validate Savings
+
+IF savings is not a whole number OR savings < 0 OR savings > MAX_SAVINGS THEN
+
+DISPLAY "Input Error: Enter a valid savings amount between 0 and 50,000,000 UGX."
+
+STOP
+
+ENDIF
+
+5. Collect Membership Period
+
+DISPLAY "Enter membership period in months:"
+
+INPUT months
+
+6. Validate Membership Period
+
+IF months is not a whole number OR months < 0 OR months > MAX_MONTHS THEN
+
+DISPLAY "Input Error: Enter a valid membership period between 0 and 600 months."
+
+STOP
+
+ENDIF
+
+7. Determine Eligibility
+
+eligible = (savings >= MIN_SAVINGS) AND (months >= MIN_MONTHS)
+
+8. Calculate Maximum Loan
+
+IF eligible = TRUE THEN
+
+maximumLoan = savings * LOAN_MULTIPLIER
+
+ELSE
+
+maximumLoan = 0
+
+ENDIF
+
+---

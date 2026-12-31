@@ -1,5 +1,10 @@
-First, we used #define for the fixed values like MIN_SAVINGS 500000, MIN_MONTHS 6, and LOAN_MULTIPLIER 3. we did this instead of writing the numbers everywhere in the code. we also added MAX_SAVINGS 50000000 and MAX_MONTHS 600 to reject unrealistic inputs.
-we used long for savings, months, and maximumloan instead of int because the money values are big. For example, savings of 50,000,000 multiplied by 3 is 150,000,000, so long is safer.
-For input, we used scanf("%ld%c", &savings, &extra): If the user types anything after the number, or types a negative number, the program prints a rejection message and stops using return 0. we checked savings first, then months, so the user knows exactly which input was wrong. For the decision, we used nested if statements. The outer if checks savings, and the inner if checks months. This gives me 4 possible outcomes, which we stored in a variable called eligible from 1 to 4. we did it this way instead of printing immediately so that the decision part and the printing part are separate.
-After that, we used a switch statement to print the loan slip based on the value of eligible. Case 1 is for eligible members, so it calculates maximumloan = LOAN_MULTIPLIER * savings. Cases 2, 3, and 4 print the specific reason for rejection, so the member knows if they failed savings, membership, or both. For rejected members, maximumloan stays at 0, which we initialized at the start.
+First, we used #define for the fixed values like MIN_SAVINGS 500000, MIN_MONTHS 6, and LOAN_MULTIPLIER 3. we did this instead of writing the numbers everywhere in the code.
+We also added MAX_SAVINGS 50000000 and MAX_MONTHS 600 to reject unrealistic inputs.
+We used long for savings, months, and maximumloan instead of int because the money values are big. For example, savings of 50,000,000 multiplied by 3 is 150,000,000, so long is safer.
+For input, we used scanf("%ld%c", &savings, &extra): If the user types anything after the number, or types a negative number, the program prints a rejection message and stops using return 0.
+We checked savings first, then months, so the user knows exactly which input was wrong.
+For the decision, we used nested if statements. The outer if checks savings, and the inner if checks months.This gives me 4 possible outcomes, which we stored in a variable called eligible from 1 to 4. we did it this way instead of printing immediately so that the decision part and the printing part are separate.
+After that, we used a switch statement to print the loan slip based on the value of eligible;
+ Case 1 is for eligible members, so it calculates maximumloan = LOAN_MULTIPLIER * savings.
+ Cases 2, 3, and 4 print the specific reason for rejection, so the member knows if they failed savings, membership, or both. For rejected members, maximumloan stays at 0, which we initialized at the start.
 Finally, we printed the result in a slip format with lines of = signs to make the output clear and neat for the user.

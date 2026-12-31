@@ -1,0 +1,18 @@
+Name: Nuwahereza Davis
+Reg Number; VU-BCS-2607-0105-DAY
+What i produced:
+    The test row screenshots for the program.
+    The test improvement table (TESTING.md).
+    The DESIGN_DECISION.txt description of the program.
+My main commits(shot commit IDs):
+    3dafb73 Both conditons at the same limit
+    e34480e Adding screenshots as evidennce
+    8e2c90a Add test evidence screenshots
+    96041df Testing strings
+    6136706 Both conditions exactly at the limit
+    b63add9 Invalid Month input
+    e1b3e63 Adding a practical test of float numbers
+    f5d67d8 Fix Loan calculation out format specifier
+
+
+    
