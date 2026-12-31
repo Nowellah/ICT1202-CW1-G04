@@ -9,3 +9,6 @@ What i produced:
 5.Designed the loan eligibility calculation.
 6.Developed the maximum loan amount calculation.
 7.Contributed my pseudocode to the combined group design.
+My main commits (short commit IDs);
+38b0a62 - Add Hillary's separate Part1 SACCO pseudocode.
+13a801c - Add Hillary's contribution record
