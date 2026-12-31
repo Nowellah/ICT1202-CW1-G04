@@ -127,4 +127,4 @@ DISPLAY "--------------------------------"
 
 DISPLAY "Thank you for being a SACCO member."
 
-END
+END.
