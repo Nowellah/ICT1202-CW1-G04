@@ -1,66 +1,130 @@
+SACCO LOAN APPLICATION
 
- Project:  ICT1202 Coursework 1 - Group 04
- Case:     Case 19 Version A (SACCO Loans)
- File:     design/pseudocode.txt
- Purpose:  Determine SACCO loan eligibility and calculate the
-           maximum loan amount based on member savings and
-         months of membership.
+Case 19 Version A – ICT1202 Coursework 1
+
+PART 1 – HILLARY
 
 START
 
-       Constants (Business Rules and Input Limits)
-    CONSTANT MIN_SAVINGS     = 500,000
-    CONSTANT MAX_SAVINGS     = 50,000,000
-    CONSTANT MIN_MONTHS      = 6
-    CONSTANT MAX_MONTHS      = 600
-    CONSTANT LOAN_MULTIPLIER = 3
+1. Declare Constants
 
-         Variable Declarations
-    DECLARE savings AS INTEGER
-    DECLARE months  AS INTEGER
-    DECLARE maxLoan AS INTEGER
+CONSTANT MIN_SAVINGS = 500000
 
-        Step 1: Collect Inputs
-    DISPLAY "Enter savings balance (UGX, 0 to 50,000,000): "
-    INPUT savings
+CONSTANT MAX_SAVINGS = 50000000
 
-    DISPLAY "Enter months of membership (0 to 600): "
-    INPUT months
+CONSTANT MIN_MONTHS = 6
 
-       Step 2: Validate Inputs
-    IF savings < 0 OR savings > MAX_SAVINGS THEN
-        DISPLAY "Input Error: Savings balance must be a whole number between 0 and 50,000,000."
-        STOP
-    END IF
+CONSTANT MAX_MONTHS = 600
 
-    IF months < 0 OR months > MAX_MONTHS THEN
-        DISPLAY "Input Error: Months of membership must be a whole number between 0 and 600."
-        STOP
-    END IF
+CONSTANT LOAN_MULTIPLIER = 3
 
-       Step 3: Evaluate Eligibility and Output Loan Slip
-    DISPLAY "------------------------------------------"
-    DISPLAY "           SACCO LOAN SLIP         "
-    DISPLAY "------------------------------------------"
+2. Declare Variables
 
-    IF savings >= MIN_SAVINGS AND months >= MIN_MONTHS THEN
-        maxLoan = savings * LOAN_MULTIPLIER
-        DISPLAY "Decision: ELIGIBLE"
-        DISPLAY "Maximum Loan Amount: UGX ", maxLoan
-    ELSE
-        maxLoan = 0
+DECLARE savings AS INTEGER
 
-        IF savings < MIN_SAVINGS AND months < MIN_MONTHS THEN
-            DISPLAY "Decision: NOT ELIGIBLE (savings below UGX 500,000 and membership under 6 months)"
-        ELSE IF savings < MIN_SAVINGS THEN
-            DISPLAY "Decision: NOT ELIGIBLE (savings below UGX 500,000)"
-        ELSE
-            DISPLAY "Decision: NOT ELIGIBLE (membership under 6 months)"
-        END IF
+DECLARE months AS INTEGER
 
-        DISPLAY "Maximum Loan Amount: UGX ", maxLoan
-    END IF
+DECLARE maximumLoan AS INTEGER
 
-    DISPLAY "-------------------------------------------"
+DECLARE eligible AS BOOLEAN
 
-END
+3. Collect Member Information
+
+DISPLAY "Enter savings balance in UGX:"
+
+INPUT savings
+
+4. Validate Savings
+
+IF savings is not a whole number OR savings < 0 OR savings > MAX_SAVINGS THEN
+
+DISPLAY "Input Error: Enter a valid savings amount between 0 and 50,000,000 UGX."
+
+STOP
+
+ENDIF
+
+5. Collect Membership Period
+
+DISPLAY "Enter membership period in months:"
+
+INPUT months
+
+6. Validate Membership Period
+
+IF months is not a whole number OR months < 0 OR months > MAX_MONTHS THEN
+
+DISPLAY "Input Error: Enter a valid membership period between 0 and 600 months."
+
+STOP
+
+ENDIF
+
+7. Determine Eligibility
+
+eligible = (savings >= MIN_SAVINGS) AND (months >= MIN_MONTHS)
+
+8. Calculate Maximum Loan
+
+IF eligible = TRUE THEN
+
+maximumLoan = savings * LOAN_MULTIPLIER
+
+ELSE
+
+maximumLoan = 0
+
+ENDIF
+
+---
+
+SACCO LOAN APPLICATION
+
+Case 19 Version A – ICT1202 Coursework 1
+
+
+PART 2 – COSMAS JORDAN AYIKO
+
+9. Generate SACCO Receipt Slip
+
+DISPLAY "--------------------------------"
+
+DISPLAY "       SACCO LOAN RECEIPT"
+
+DISPLAY "--------------------------------"
+
+DISPLAY "Savings Balance: UGX ", savings
+
+DISPLAY "Membership Period: ", months, " months"
+
+IF eligible = TRUE THEN
+
+DISPLAY "Decision: ELIGIBLE"
+
+DISPLAY "Maximum Loan Amount: UGX ", maximumLoan
+
+ELSE
+
+DISPLAY "Decision: NOT ELIGIBLE"
+
+IF savings < MIN_SAVINGS THEN
+
+    DISPLAY "Reason: Insufficient savings. Minimum required is UGX 500,000."
+
+ENDIF
+
+IF months < MIN_MONTHS THEN
+
+    DISPLAY "Reason: Membership period is below the required 6 months."
+
+ENDIF
+
+DISPLAY "Maximum Loan Amount: UGX ", maximumLoan
+
+ENDIF
+
+DISPLAY "--------------------------------"
+
+DISPLAY "Thank you for being a SACCO member."
+
+END.
