@@ -2,10 +2,14 @@ IPO TABLE AND RULES – Case 19 Version A (SACCO Loans)
 
 1. INTRODUCTION
 
-This document presents the analysis for a SACCO Loan Eligibility System 
-
-The proposed program will help a loans officer determine whether a SACCO member qualifies for a loan based on the member’s savings balance and length of membership
-If the member meets both eligibility conditions, the program will calculate the maximum loan amount using the loan multiplier supplied in the case rules. If the member does not meet the conditions, the program
+This document presents the analysis for a SACCO Loan Eligibility
+System 
+The proposed program will help a loans officer determine whether
+a SACCO member qualifies for a loan based on the member’s savings
+balance and length of membership
+If the member meets both eligibility conditions, the program will
+calculate the maximum loan amount using the loan multiplier supplied in
+the case rules. If the member does not meet the conditions, the program
 will display that the member is not eligible and explain the reason
   
 2.  WHAT THE CLIENT WANTS ( Understanding the problem)
@@ -25,10 +29,9 @@ will display that the member is not eligible and explain the reason
 INPUTS (what the program asks for)
 
 Input 1
- Savings balance - Meaning: The amount of money the member has saved with the SACCO. 
-- Unit: Uganda shillings (UGX)
-- Accepted values:
-Whole numbers from 0 to 50,000,000
+ Savings balance - Meaning: The amount of money the member has
+saved with the SACCO. - Unit: Uganda shillings (UGX). - Accepted values:
+Whole numbers from 0 to 50,000,000.
 
 Input 2
  Membership period - Meaning: The number of complete months the
@@ -62,17 +65,18 @@ operation 4
 forexample
 eligible = (savings >= 500000) && (months >= 6)
 
-The logical AND operator (&&) is suitable because both conditions must be true for the member to qualify
+The logical AND operator (&&) is suitable because both conditions must
+be true for the member to qualify
 
 operation 5
  Calculate the maximum loan 
-If eligible is true, calculate maximum loan = savings * 3
- - If eligible is false, set maximum loan = 0
+If eligible is true, calculate maximum loan = savings * 3. - If eligible is false, set maximum loan = 0
 
 operation 6
- Identify the reason for ineligibility. - If savings are below UGX 500,000, report insufficient savings.
- - If membership is below 6months, report that the membership period is too short
- - If both conditions fail, report both reasons.
+ Identify the reason for ineligibility. - If savings are below
+UGX 500,000, report insufficient savings. - If membership is below 6
+months, report that the membership period is too short. - If both
+conditions fail, report both reasons.
 
 operation 7
  Display the result
@@ -89,15 +93,16 @@ For valid inputs, the program should display:
 -   The maximum loan amount in UGX
 
 For invalid inputs, the program should:
-Display a clear message identifying the invalid entry
+Display a clear messageidentifying the invalid entry
  Stop processing
- Not display a loan assessment result
+ Not display a loanassessment result
 
 
 
-INPUT VALIDATION ANALYSIS (list of rules tthe program must follow)
+INPUT VALIDATION ANALYSIS (list of rules tthe program must follow
 
-Input validation is necessary to prevent incorrect data from being processed
+Input validation is necessary to prevent incorrect data from being
+processed
 
  Savings validation
 
@@ -124,9 +129,12 @@ Empty entry: no value supplied
 
 The program must treat invalid input differently from an applicationthat is valid but does not qualify
 
-Example of invalid input: Savings = -200,000 This must be rejected because savings cannot be negative
+Example of invalid input: Savings = -200,000 This must be rejected
+because savings cannot be negative
 
-Example of valid but ineligible input: Savings = 300,000 Membership = 8 months These are valid values, but the member does not qualify because savings are below UGX 500,000
+Example of valid but ineligible input: Savings = 300,000 Membership = 8
+months These are valid values, but the member does not qualify because
+savings are below UGX 500,000
 
 
  ALGORITHM
@@ -139,18 +147,21 @@ The algorithm describes the logical steps the program follows
 
 3.  Read the savings balance
 
-4.  Check whether the savings entry is a valid whole number within the range 0 to 50,000,000
+4.  Check whether the savings entry is a valid whole number within the
+    range 0 to 50,000,000
 5.  If the savings entry is invalid, display the error and stop
 
 6.  Ask the user to enter the membership period in months
 
 7.  Read the membership period
 
-8.  Check whether the membership entry is a valid whole number within the range 0 to 600
+8.  Check whether the membership entry is a valid whole number within
+    the range 0 to 600
 
 9.  If the membership entry is invalid, display the error and stop
 
-10. Check whether savings are at least UGX 500,000 AND membership is at least 6 months
+10. Check whether savings are at least UGX 500,000 AND membership is at
+    least 6 months
 
 11. If both conditions are true:
 
@@ -161,8 +172,10 @@ The algorithm describes the logical steps the program follows
 
     a.  Set the maximum loan to UGX 0.
     b.  Set the decision to NOT ELIGIBLE.
-    c.  Identify whether savings, membership, or both conditions were not met
+    c.  Identify whether savings, membership, or both conditions were
+        not met
 
-13. Display the savings, membership period, decision, reason where applicable, and maximum loan
+13. Display the savings, membership period, decision, reason where
+    applicable, and maximum loan
 
 14. End the program
