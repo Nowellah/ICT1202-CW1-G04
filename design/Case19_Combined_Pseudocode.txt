@@ -77,3 +77,54 @@ maximumLoan = 0
 ENDIF
 
 ---
+
+SACCO LOAN APPLICATION
+
+Case 19 Version A – ICT1202 Coursework 1
+
+
+PART 2 – COSMAS JORDAN AYIKO
+
+9. Generate SACCO Receipt Slip
+
+DISPLAY "--------------------------------"
+
+DISPLAY "       SACCO LOAN RECEIPT"
+
+DISPLAY "--------------------------------"
+
+DISPLAY "Savings Balance: UGX ", savings
+
+DISPLAY "Membership Period: ", months, " months"
+
+IF eligible = TRUE THEN
+
+DISPLAY "Decision: ELIGIBLE"
+
+DISPLAY "Maximum Loan Amount: UGX ", maximumLoan
+
+ELSE
+
+DISPLAY "Decision: NOT ELIGIBLE"
+
+IF savings < MIN_SAVINGS THEN
+
+    DISPLAY "Reason: Insufficient savings. Minimum required is UGX 500,000."
+
+ENDIF
+
+IF months < MIN_MONTHS THEN
+
+    DISPLAY "Reason: Membership period is below the required 6 months."
+
+ENDIF
+
+DISPLAY "Maximum Loan Amount: UGX ", maximumLoan
+
+ENDIF
+
+DISPLAY "--------------------------------"
+
+DISPLAY "Thank you for being a SACCO member."
+
+END.
