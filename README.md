@@ -2,8 +2,8 @@
 
 ## Repository Information
 - **Repository Link**: https://github.com/Nowellah/ICT1202-CW1-G04.git
-- **Final Tag**: [TODO: Insert final tag]
-- **Final Commit ID**: [TODO: Insert commit ID]
+- **Final Tag**: cw1-final
+- **Final Commit ID**: 618427efd75976564b7873104b2b194a0461eb37
 
 ## Project Details
 - **Group Number**: D-G04
@@ -27,9 +27,6 @@
 | 11 | NUWAHEREZA DAVIS | VU-BCS-2607-0105-DAY | TESTER & DOCUMENTER | 
 
 
-
-## Extensions
-[TODO: List any additional features or extensions implemented beyond the basic requirements]
 
 
 ## Project Structure
