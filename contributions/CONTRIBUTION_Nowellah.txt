@@ -1,0 +1,13 @@
+Name:          Ampiire Bridget Nowellah
+Reg. number:   VU-BCS-2607-4893-DAY 
+Role:          Group Leader 
+What I produced: 
+  - created and invited team members to the group Repository
+  - defined the folder structure, created files
+  - defined group roles  
+  - Tagged the final commmit
+  - Guided/managed the team throughout the whole process
+My main commits (short commit IDs): 
+81d4f06   Initial commit - Repository and folder structure setup
+d2603e2   Define clear meber roles, update README
+fdcf446   Add test screenshot
